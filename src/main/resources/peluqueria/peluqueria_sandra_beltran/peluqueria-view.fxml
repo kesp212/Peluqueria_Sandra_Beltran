@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<Pane cache="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="530.0" prefWidth="780.0" scaleShape="false" stylesheets="@styles.css" fx:controller="peluqueria.peluqueria_sandra_beltran.controller.PeluqueriaController" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="178.0" fitWidth="188.0" layoutX="495.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="137.0" layoutY="80.0" prefHeight="64.0" prefWidth="259.0" text="Agenda tu hora" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="30.0" />
+         </font>
+      </Label>
+      <VBox layoutX="37.0" layoutY="182.0" prefHeight="146.0" prefWidth="285.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="23.0" prefWidth="302.0" text="Datos del cliente" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="15.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="15.0" />
+               </VBox.margin>
+            </Label>
+            <TextField opacity="0.72" fx:id="txtIngreseNombre" prefHeight="25.0" prefWidth="285.0" stylesheets="@styles.css" text="Ingrese nombre y apellido">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="10.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+            </TextField>
+            <TextField opacity="0.72" fx:id="txtIngreseRut" prefHeight="25.0" prefWidth="285.0" text="Ingrese su rut">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="10.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+            </TextField>
+            <TextField opacity="0.72" fx:id="txtIngreseNum" prefHeight="25.0" prefWidth="352.0" text="Ingrese numero celular">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="10.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+            </TextField>
+            <TextField opacity="0.72" fx:id="txtIngreseMail" prefHeight="25.0" prefWidth="352.0" text="Ingrese e-mail">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="10.0" />
+               </font>
+            </TextField>
+         </children>
+      </VBox>
+      <VBox layoutX="470.0" layoutY="182.0" prefHeight="146.0" prefWidth="285.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="23.0" prefWidth="302.0" text="Datos del servicio" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" size="15.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="15.0" />
+               </VBox.margin>
+            </Label>
+            <ComboBox prefHeight="25.0" prefWidth="285.0" fx:id="cmbServicio" promptText="Seleccione servicio" stylesheets="@styles.css">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </ComboBox>
+            <ComboBox prefHeight="25.0"  fx:id="cmbTipoCorte" prefWidth="285.0" promptText="Tipo de corte" stylesheets="@styles.css">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <effect>
+                  <DropShadow />
+               </effect>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+            </ComboBox>
+            <ComboBox layoutX="10.0" layoutY="48.0" fx:id="cmbTipoLargo" prefHeight="25.0" prefWidth="285.0" promptText="Tipo de largo" stylesheets="@styles.css">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <effect>
+                  <DropShadow />
+               </effect>
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+            </ComboBox>
+            <CheckBox alignment="CENTER" fx:id="chkPeinadoEspecial" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="19.0" prefWidth="246.0" text="Peinado Especial" textAlignment="CENTER" textFill="WHITE">
+               <VBox.margin>
+                  <Insets bottom="17.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="Lucida Calligraphy Italic" />
+               </font>
+            </CheckBox>
+            <CheckBox alignment="BOTTOM_CENTER" fx:id="chkDecoloracion" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="19.0" prefWidth="246.0" text="Decoloracion" textFill="WHITE">
+               <font>
+                  <Font name="Lucida Calligraphy Italic" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+            </CheckBox>
+         </children>
+      </VBox>
+      <Button layoutX="584.0" layoutY="433.0" fx:id="btnGrabar" mnemonicParsing="false" onAction= "#onGrabar" prefHeight="25.0" prefWidth="128.0" text="Grabar" visible="false">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="52.0" layoutY="433.0" fx:id="btnVerAgenda" mnemonicParsing="false" onAction="#onVerAgenda" prefHeight="25.0" prefWidth="128.0" stylesheets="@styles.css" text="Ver agenda" visible="false">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="12.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="116.0" fitWidth="786.0" layoutX="-5.0" pickOnBounds="true">
+         <image>
+            <Image url="@wave.png" />
+         </image>
+      </ImageView>
+      <TableView layoutX="15.0" layoutY="182.0" prefHeight="229.0" prefWidth="746.0" visible="false">
+        <columns>
+          <TableColumn prefWidth="75.0" fx:id="colRut" text="Rut" />
+          <TableColumn prefWidth="232.7999496459961" fx:id="colNombre" text="Nombre completo" />
+            <TableColumn minWidth="3.20001220703125" fx:id="colTelefono" prefWidth="81.60003662109375" text="Telefono" />
+            <TableColumn prefWidth="155.20004272460938" fx:id="colServicio" text="Servicio" />
+            <TableColumn prefWidth="87.99993896484375" fx:id="colEstado" text="Estado" />
+            <TableColumn minWidth="0.0" fx:id="colCosto" prefWidth="116.0001220703125" text="Costo" />
+        </columns>
+      </TableView>
+      <Button layoutX="52.0" layoutY="433.0" fx:id="btnModificar" mnemonicParsing="false" onAction="#onModificar" prefHeight="25.0" prefWidth="128.0" stylesheets="@styles.css" text="Modificar">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="203.0" layoutY="433.0" fx:id="btnEliminar" mnemonicParsing="false" onAction="#onEliminar" prefHeight="25.0" prefWidth="128.0" stylesheets="@styles.css" text="Eliminar">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="584.0" layoutY="433.0" fx:id="btnAgendar" mnemonicParsing="false" onAction="#onAgendar" prefHeight="25.0" prefWidth="128.0" stylesheets="@styles.css" text="Agendar">
+         <font>
+            <Font name="Lucida Calligraphy Italic" size="12.0" />
+         </font>
+      </Button>
+      <Label layoutX="347.0" layoutY="499.0" prefHeight="17.0" prefWidth="86.0" text="Ingrese datos" textFill="WHITE" />
+   </children>
+   <cursor>
+      <Cursor fx:constant="HAND" />
+   </cursor>
+</Pane>
